@@ -1,3 +1,5 @@
+Steps for running the shopping-list locally. Assumes dboo server is installed in default location.
+
 ## Build client package
 
 In directory _shopping-list/client_
@@ -5,6 +7,8 @@ In directory _shopping-list/client_
 `> npm install`
 
 `> npm run build`
+
+The npm run build must be run for every change as the server does not support auto reload of changes. 
 
 ## Create dboo server instance
 
