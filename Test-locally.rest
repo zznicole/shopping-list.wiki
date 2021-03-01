@@ -2,8 +2,10 @@
 
 In directory _shopping-list/client_
 
-`> npm install
-> npm run build`
+.. code-block: cpp
+
+  > npm install
+  > npm run build
 
 ## Create dboo server instance
 
