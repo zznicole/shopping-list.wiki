@@ -34,7 +34,11 @@ To update the dboo module to the latest:
 
 ## Create database
 
+The following creates the shopping-list database, access groups and user
+
 `> node ./script/create_database.js`
+
+The following defines the classes that the shopping-list stores in the database:
 
 `> node ./script/define_types.js`
 
