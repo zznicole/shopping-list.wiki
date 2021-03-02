@@ -41,3 +41,11 @@ In directory _shopping-list/server_
 In directory _shopping-list/server_
 
 `> node server.js`
+
+or, if above requires root permissions:
+
+`> sudo node server.js`
+
+An alternative to the sudo above may be to edit the shopping-list/server/config/default.json and change the httpPort to something else than 80.
+
+
