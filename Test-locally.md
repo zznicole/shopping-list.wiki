@@ -28,6 +28,10 @@ In directory _shopping-list/server_
 
 `> npm install`
 
+To update the dboo module to the latest:
+
+`> npm update dboo`
+
 ## Create database
 
 `> node ./script/create_database.js`
