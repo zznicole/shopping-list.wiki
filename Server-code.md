@@ -10,6 +10,8 @@ Authentication
 
 Email sending
 =============
+Emails are sent through AWS SES.
+
 
 Classifier/Aggregator
 =====================
