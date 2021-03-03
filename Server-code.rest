@@ -5,7 +5,7 @@ All entry points for the API are in server.js, and consists of both GET and POST
 User registration and verification
 ==================================
 
-*Api:* /signup
+**Api:** /signup
 
 When the user is first registered, three objects are created of classes UserId, User and UserPassword. They are kept together with a verification code and creation time in a lookup table in memory and not saved to the database. At this point the user cannot login yet.
 
