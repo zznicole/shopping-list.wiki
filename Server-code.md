@@ -1,10 +1,15 @@
 
-##API
+API
+===
 
-##User registration and verification
+User registration and verification
+==================================
 
-##Authentication
+Authentication
+==============
 
-##Email sending
+Email sending
+=============
 
-##Classifier/Aggregator
+Classifier/Aggregator
+=====================
