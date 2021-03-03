@@ -1,5 +1,5 @@
-API
-User registration
-Authentication
-Email
-Classifier/Aggregator
+##API
+##User registration and verification
+##Authentication
+##Email sending
+##Classifier/Aggregator
