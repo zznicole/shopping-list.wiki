@@ -11,7 +11,7 @@ Run from server directory:
 
   > cd shopping-list/server
   > ./script/deploy.sh <environment>
-  where <environment> is test1, test2, staging or prod (but don't use prod)
+  where <environment> is test1, test2, staging
 
 For production deployment use:
 
