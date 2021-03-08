@@ -3,7 +3,13 @@ Deploy to test and prod environments
 
 Use the deploy.sh script for deploying to test and staging environments:
 
-  shopping-list/server/script/deploy.sh
+  shopping-list/server/script/deploy.sh 
+
+.. code-block:: bash
+
+  > cd shopping-list/server
+  > ./script/deploy.sh test1
+
 
 Environments
 ------------
