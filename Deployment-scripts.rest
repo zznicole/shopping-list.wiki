@@ -19,8 +19,8 @@ For production deployment use:
 
   > cd shopping-list/server
   > ./script/deploy.sh staging
-  > ./script/deploy.sh staging
-  where <environment> is test1, test2, staging or prod (but don't use prod)
+  > ./script/move_staging_to_prod.sh
+
 
 
 Environments
