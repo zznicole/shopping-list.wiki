@@ -8,7 +8,8 @@ Use the deploy.sh script for deploying to test and staging environments:
 .. code-block:: bash
 
   > cd shopping-list/server
-  > ./script/deploy.sh test1
+  > ./script/deploy.sh <environment>
+  where <environment> is test1, test2, staging or prod (but don't use prod)
 
 
 Environments
