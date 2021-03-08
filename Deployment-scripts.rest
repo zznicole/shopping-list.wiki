@@ -1,0 +1,41 @@
+Deploy to test and prod environments
+====================================
+
+Use the deploy.sh script for deploying to test and staging environments:
+
+  shopping-list/server/script/deploy.sh
+
+Environments
+------------
+
+There are two test environments:
+
+  test1
+  test2
+
+and one staging environment:
+
+  staging
+
+as well as a production environment:
+
+  prod
+
+Using the deploy script, 
+
+
+Configuration files
+-------------------
+
+Locally:
+
+
+Environment files:
+
+
+Creating a new environment:
+
+  shopping-list/server/script/create_environment.sh
+
+
+
