@@ -19,6 +19,7 @@ For production deployment use:
 
   > cd shopping-list/server
   > ./script/deploy.sh staging
+  # check that staging works
   > ./script/move_staging_to_prod.sh
 
 
