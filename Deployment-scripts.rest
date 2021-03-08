@@ -13,6 +13,15 @@ Run from server directory:
   > ./script/deploy.sh <environment>
   where <environment> is test1, test2, staging or prod (but don't use prod)
 
+For production deployment use:
+
+.. code-block:: bash
+
+  > cd shopping-list/server
+  > ./script/deploy.sh staging
+  > ./script/deploy.sh staging
+  where <environment> is test1, test2, staging or prod (but don't use prod)
+
 
 Environments
 ------------
