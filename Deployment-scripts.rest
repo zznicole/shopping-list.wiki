@@ -5,6 +5,8 @@ Use the deploy.sh script for deploying to test and staging environments:
 
   shopping-list/server/script/deploy.sh 
 
+Run from server directory:
+
 .. code-block:: bash
 
   > cd shopping-list/server
