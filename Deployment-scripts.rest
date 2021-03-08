@@ -21,7 +21,9 @@ as well as a production environment:
 
   * prod
 
-Using the deploy script, 
+Using the deploy script, you generally deploy to test1 and test2 for testing of your working copy. 
+
+The staging environment is used as a step in the production deployment. The code is cloned/pulled from github to your local PC, built and then the relevant files are rsync'ed to the server's staging area. The deployment should be tested and once deemed ok, the script move_staging_to_prod.sh is run to change the current staging environment into the new production environment. If there are any database changes, the current production database should first be cloned into the staging environment so that any database changes can be verified prior to going live.
 
 
 Configuration files
