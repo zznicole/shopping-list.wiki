@@ -10,16 +10,16 @@ Environments
 
 There are two test environments:
 
-  test1
-  test2
+  * test1
+  * test2
 
 and one staging environment:
 
-  staging
+  * staging
 
 as well as a production environment:
 
-  prod
+  * prod
 
 Using the deploy script, 
 
